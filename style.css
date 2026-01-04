@@ -1,0 +1,44 @@
+/* Reset básico */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: linear-gradient(135deg,#f5f7fa 0%, #c3cfe2 100%);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  display:flex;align-items:center;justify-content:center;padding:24px;
+}
+
+.card{
+  width:100%;max-width:420px;background:linear-gradient(180deg,rgba(255,255,255,0.9),#ffffff);border-radius:16px;padding:28px;box-shadow:0 10px 30px rgba(15,20,30,0.12);text-align:center;
+}
+
+.avatar{
+  width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:white;font-size:28px;margin:0 auto 12px;box-shadow:0 6px 18px rgba(102,126,234,0.18);
+}
+
+.name{font-size:20px;margin-bottom:6px;color:#0f1724}
+.role{font-size:13px;color:#475569;margin-bottom:18px}
+
+.links{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+.btn{
+  display:flex;gap:10px;align-items:center;justify-content:center;padding:12px;border-radius:12px;text-decoration:none;font-weight:600;color:#0f1724;transition:transform .15s ease, box-shadow .15s ease;
+}
+.btn svg{flex-shrink:0}
+.btn span{font-size:14px}
+
+.btn-whatsapp{background:linear-gradient(135deg,#25D366,#1EBEA5);color:#04201C}
+.btn-instagram{background:linear-gradient(135deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);color:#fff}
+
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(2,6,23,0.08)}
+
+.hint{font-size:12px;color:#6b7280;margin-top:6px}
+footer.made-by{position:fixed;left:12px;right:12px;bottom:12px;text-align:center;font-size:12px;color:#344054}
+footer.made-by a{text-decoration:none;color:inherit;font-weight:600}
+
+/* Responsivo: empilhar no celular */
+@media (max-width:420px){
+  .card{padding:20px}
+  .links{grid-template-columns:1fr;gap:10px}
+  .avatar{width:84px;height:84px;font-size:24px}
+}
